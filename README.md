@@ -1,16 +1,16 @@
 # Interview Prep
 
-Tài liệu tự ôn phỏng vấn backend: Java, Spring, SQL, system design, DSA và tiếng Anh.
+My notes for backend interviews: Java, Spring, SQL, system design, DSA and HR questions. Most notes are in Vietnamese.
 
-**Đọc trên web:** [phihung0131.github.io/interview-prep](https://phihung0131.github.io/interview-prep/)
+**Read online:** [phihung0131.github.io/interview-prep](https://phihung0131.github.io/interview-prep/)
 
-| Thư mục / file | Nội dung |
+| Path | Contents |
 |---|---|
-| `interview-2211/on-tap/` | Bộ ôn tập dạng web, là phần được đưa lên GitHub Pages |
-| `Backend/` | Java Core, Multithreading, Spring, Design Pattern, lộ trình học |
-| `Java/`, `SQL.md` | Ghi chú Java và SQL |
-| `SystemDesign.md`, `DSA.md` | System design, cấu trúc dữ liệu và giải thuật |
-| `CV-Questions/` | Câu hỏi phỏng vấn theo từng ý trong CV |
-| `HR English/` | Câu hỏi HR bằng tiếng Anh |
+| `interview-2211/on-tap/` | Web study set, published to GitHub Pages |
+| `Backend/` | Java Core, multithreading, Spring, design patterns, learning roadmap |
+| `Java/`, `SQL.md` | Java and SQL notes |
+| `SystemDesign.md`, `DSA.md` | System design, data structures and algorithms |
+| `CV-Questions/` | Questions for each point in my CV |
+| `HR English/` | HR questions in English |
 
-GitHub Pages tự cập nhật khi có thay đổi trong `interview-2211/on-tap/` trên nhánh `main`.
+GitHub Pages updates when files in `interview-2211/on-tap/` change on `main`.
